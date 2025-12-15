@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="scheduleStyle.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>Scheduler</title>
+</head>
+
+<body>
+    <!-- A <div> for the live clock.
+An <input type="datetime-local"> for the user to pick a date/time.
+A button to start the countdown.
+A <div> to show the countdown. -->
+
+    <div class="d-flex align-content-center justify-content-center">
+        <div id="clockElement">
+            <label for="localeSelect">Change Locale:</label>
+            <select id="localeSelect" name="locale">
+                <option value="en-GB">English (United Kingdom)</option>
+                <option value="fr-FR">French (France)</option>
+                <option value="de-DE">German (Germany)</option>
+                <option value="es-ES">Spanish (Spain)</option>
+                <option value="it-IT">Italian (Italy)</option>
+                <option value="nl-NL">Dutch (Netherlands)</option>
+                <option value="pt-BR">Portuguese (Brazil)</option>
+                <option value="ru-RU">Russian (Russia)</option>
+                <option value="zh-CN">Chinese (Simplified, China)</option>
+                <option value="zh-TW">Chinese (Traditional, Taiwan)</option>
+                <option value="ja-JP">Japanese (Japan)</option>
+                <option value="ko-KR">Korean (South Korea)</option>
+                <option value="ar-SA">Arabic (Saudi Arabia)</option>
+                <option value="hi-IN">Hindi (India)</option>
+                <option value="th-TH">Thai (Thailand)</option>
+                <option value="tr-TR">Turkish (Turkey)</option>
+                <option value="sv-SE">Swedish (Sweden)</option>
+                <option value="pl-PL">Polish (Poland)</option>
+                <option value="cs-CZ">Czech (Czech Republic)</option>
+                <option value="el-GR">Greek (Greece)</option>
+            </select>
+            <br><br>
+            <div id="clock"></div>
+        </div>
+    </div>
+
+    <br><br>
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6">
+
+                <form id="eventForm" class="d-flex align-items-center flex-column">
+                    <div class="w-100">
+                        <label for="event">Event:</label>
+                        <input type="text" id="event" class="form-control" required>
+                    </div>
+
+                    <br><br>
+
+                    <div class="w-100">
+                        <label for="date">Date:</label>
+                        <input type="datetime-local" id="date" class="form-control" required>
+                    </div>
+
+                    <br><br>
+
+                    <div>
+                        <input type="submit" value="Enter Event" class="btn btn-primary">
+                    </div>
+                </form>
+
+                <br><br>
+
+                <ul id="countdownList" class="list-unstyled"></ul>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="scheduleApp.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
